@@ -68,7 +68,12 @@ setInterval(drawMatrix, 60);
 const form = document.getElementById("terminal-form");
 const input = document.getElementById("command-input");
 const output = document.getElementById("terminal-output");
+ /* =================================
+   2.1 TERMINAL COMMAND HISTORY
+================================= */
 
+const commandHistory = [];
+let historyIndex = 0;
 
 /* =================================
    3. OUTPUT FUNCTION
@@ -168,7 +173,12 @@ form.addEventListener("submit", function(event) {
 
     event.preventDefault();
 
-    const command = input.value;
+    const command = input.value.trim();
+
+    if (!command) return;
+
+    commandHistory.push(command);
+    historyIndex = commandHistory.length;
 
     executeCommand(command);
 
@@ -176,6 +186,29 @@ form.addEventListener("submit", function(event) {
 
     output.scrollTop = output.scrollHeight;
 });
+input.addEventListener("keydown", function(event) {
 
-console.info("NEXUS SYSTEM INITIALIZED");
-console.info("Interactive shell ready.");
+    if (event.key === "ArrowUp") {
+
+        event.preventDefault();
+
+        if (historyIndex > 0) {
+            historyIndex--;
+            input.value = commandHistory[historyIndex];
+        }
+
+    } else if (event.key === "ArrowDown") {
+
+        event.preventDefault();
+
+        if (historyIndex < commandHistory.length - 1) {
+            historyIndex++;
+            input.value = commandHistory[historyIndex];
+        } else {
+            historyIndex = commandHistory.length;
+            input.value = "";
+        }
+
+    }
+
+});
