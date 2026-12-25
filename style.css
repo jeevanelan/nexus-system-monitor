@@ -1,0 +1,215 @@
+body {
+    background: #080b10;
+    color: #d7e1ed;
+    font-family: monospace;
+    padding: 40px;
+}
+
+h1 {
+    color: #00e5ff;
+    letter-spacing: 5px;
+}
+
+span, .online {
+    color: #00ff99;
+}
+
+section {
+    border: 1px solid #263744;
+    padding: 25px;
+    margin-top: 25px;
+    max-width: 600px;
+}
+
+li {
+    margin: 12px 0;
+}
+:root {
+    --background: #020503;
+    --surface: #07100a;
+    --text: #b5ffc9;
+    --muted: #548565;
+    --cyan: #00ff66;
+    --border: #123c20;
+}
+
+body {
+    background: #020503;
+    color: var(--text);
+}
+
+#matrix {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.16;
+    pointer-events: none;
+}
+
+.terminal {
+    position: relative;
+    z-index: 1;
+}
+
+.brand,
+h1 span,
+.section-heading span:first-child,
+.prompt span {
+    color: #00ff66;
+}
+
+/* NEXUS — MATRIX REFINEMENT */
+
+:root {
+    --background: #020503;
+    --text: #b5ffc9;
+    --muted: #548565;
+    --cyan: #00ff41;
+    --border: #163522;
+}
+
+/* Remove leftover dashboard card styling */
+
+main > section {
+    border: none !important;
+    max-width: none;
+    margin: 0;
+    background: transparent;
+}
+
+/* Consistent Matrix green */
+
+h1,
+h1 span,
+.brand,
+.section-heading span:first-child,
+.prompt span {
+    color: #00ff41;
+}
+
+/* Fix browser-default blue links */
+
+a,
+a:visited {
+    color: #00ff41;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #b5ffc9;
+}
+
+/* Give content more breathing room */
+
+.terminal {
+    width: min(1050px, 88%);
+}
+
+.hero {
+    max-width: 760px;
+}
+
+/* Subtle Matrix atmosphere */
+
+#matrix {
+    opacity: 0.10;
+}
+
+/* Keep content readable above background */
+
+.terminal {
+    position: relative;
+    z-index: 1;
+}
+
+::selection {
+    background: #00ff41;
+    color: #020503;
+}
+/* INTERACTIVE TERMINAL */
+
+.interactive-terminal {
+    margin: 55px 0;
+    padding: 22px;
+    border: 1px solid #163522;
+    background: rgba(0, 8, 3, 0.88);
+    min-height: 300px;
+}
+
+.terminal-header {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #163522;
+    color: #548565;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.terminal-output {
+    min-height: 150px;
+    overflow-wrap: anywhere;
+}
+
+.terminal-output p {
+    margin: 4px 0;
+    color: #b5ffc9;
+}
+
+.terminal-green {
+    color: #00ff41 !important;
+}
+
+.terminal-input-line {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.terminal-input-line label {
+    color: #00ff41;
+    white-space: nowrap;
+}
+
+.terminal-input-line input {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #00ff41;
+    font-family: inherit;
+    font-size: inherit;
+    caret-color: #00ff41;
+}
+
+.terminal-input-line input:focus {
+    outline: none;
+}
+
+.terminal-output .command-echo {
+    color: #00ff41;
+    margin-top: 15px;
+}
+
+.terminal-output .error {
+    color: #ff7777;
+}
+
+@media (max-width: 500px) {
+    .interactive-terminal {
+        padding: 14px;
+    }
+
+    .terminal-header {
+        font-size: 8px;
+    }
+
+    .terminal-input-line {
+        gap: 7px;
+    }
+}

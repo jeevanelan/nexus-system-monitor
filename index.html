@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Jeevan's personal engineering terminal — projects, experiments and field notes.">
+
+    <title>NEXUS — Personal Terminal</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<canvas id="matrix"></canvas>
+    <div class="terminal">
+
+        <header class="topbar">
+            <a href="#" class="brand">NEXUS<span>.</span></a>
+
+            <div class="topbar-meta">
+                <span>PERSONAL TERMINAL</span>
+                <span class="connection">
+                    <i></i> SESSION ACTIVE
+                </span>
+            </div>
+        </header>
+
+        <main>
+
+            <section class="hero" id="home">
+
+                <div class="prompt">
+                    <span>root@nexus</span>:~$ whoami
+                </div>
+
+                <p class="eyebrow">IDENTITY / 001</p>
+
+                <h1>
+                    JEEVAN<br>
+                    <span>ELANTHIRAIYAN.</span>
+                </h1>
+
+                <p class="description">
+                    Computer Science student interested in
+                    understanding how systems work beneath
+                    the interface — from software and networks
+                    to infrastructure and cloud.
+                </p>
+
+                <div class="hero-links">
+                    <a href="#experiments">[ EXPLORE WORK ]</a>
+                    <a href="https://github.com/YOUR_USERNAME"
+                       target="_blank" rel="noopener noreferrer">
+                        [ GITHUB ↗ ]
+                    </a>
+                </div>
+
+                <div class="location">
+                    <span>BASED IN</span>
+                    <span>INDIA / UTC+05:30</span>
+                </div>
+
+            </section>
+
+
+            <section class="operations" id="operations">
+
+                <div class="section-heading">
+                    <span>01 / CURRENT OPERATIONS</span>
+                    <span>IN PROGRESS</span>
+                </div>
+
+                <div class="operation">
+                    <span class="number">01</span>
+                    <span class="operation-name">Git & Version Control</span>
+                    <span class="status">LEARNING</span>
+                </div>
+
+                <div class="operation">
+                    <span class="number">02</span>
+                    <span class="operation-name">Linux & Infrastructure</span>
+                    <span class="status">EXPLORING</span>
+                </div>
+
+                <div class="operation">
+                    <span class="number">03</span>
+                    <span class="operation-name">Cloud & DevOps</span>
+                    <span class="status">BUILDING</span>
+                </div>
+
+                <div class="operation">
+                    <span class="number">04</span>
+                    <span class="operation-name">Networking & Systems</span>
+                    <span class="status">EXPLORING</span>
+                </div>
+
+            </section>
+
+
+            <section class="experiments" id="experiments">
+
+                <div class="section-heading">
+                    <span>02 / EXPERIMENT ARCHIVE</span>
+                    <span>01 ENTRY</span>
+                </div>
+
+                <article class="experiment">
+
+                    <div class="experiment-id">
+                        EXP-001 / WEB TECHNOLOGIES
+                    </div>
+
+                    <div class="experiment-content">
+                        <h2>NEXUS</h2>
+
+                        <p>
+                            A personal terminal-inspired interface
+                            documenting my technical journey,
+                            experiments and engineering interests.
+                        </p>
+
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JAVASCRIPT</span>
+                            <span>GIT</span>
+                        </div>
+                    </div>
+
+                    <span class="experiment-state">ACTIVE</span>
+
+                </article>
+
+            </section>
+
+
+            <section class="notes" id="notes">
+
+                <div class="section-heading">
+                    <span>03 / FIELD NOTES</span>
+                    <span>RECENT LOGS</span>
+                </div>
+
+                <div class="note">
+                    <time datetime="2026-12-25">25.12.26</time>
+                    <p>Initialized NEXUS repository.</p>
+                </div>
+
+                <div class="note">
+                    <time datetime="2026-12-25">25.12.26</time>
+                    <p>Implemented initial terminal interface.</p>
+                </div>
+
+                <div class="note">
+                    <time datetime="2026-12-25">25.12.26</time>
+                    <p>Exploring Git branching and version control.</p>
+                </div>
+
+            </section>
+<section class="interactive-terminal" id="terminal">
+
+    <div class="terminal-header">
+        <span>NEXUS SHELL / INTERACTIVE SESSION</span>
+        <span>TTY: 001</span>
+    </div>
+
+    <div class="terminal-output" id="terminal-output">
+        <p class="terminal-green">NEXUS SYSTEMS [VERSION 1.0]</p>
+        <p>Personal engineering terminal.</p>
+        <p>Type <span class="terminal-green">help</span> to view available commands.</p>
+        <br>
+    </div>
+
+    <form id="terminal-form" class="terminal-input-line">
+        <label for="command-input">root@nexus:~$</label>
+        <input
+            type="text"
+            id="command-input"
+            autocomplete="off"
+            spellcheck="false"
+            autofocus
+            aria-label="Enter terminal command"
+        >
+    </form>
+
+</section>
+        </main>
+
+
+        <footer>
+
+            <div class="footer-prompt">
+                <span>root@nexus</span>:~$ <span class="cursor">_</span>
+            </div>
+
+            <div class="footer-meta">
+                <span>NEXUS / BUILD 001</span>
+                <span>BUILT WITH CURIOSITY.</span>
+            </div>
+
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+    
