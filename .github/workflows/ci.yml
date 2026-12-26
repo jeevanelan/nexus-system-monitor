@@ -25,6 +25,8 @@ jobs:
           test -f style.css
           test -f script.js
           echo "All required files are present!"
+      - name: Validate HTML
+        run: npx --yes html-validate index.html
 
       - name: Check JavaScript syntax
         run: node --check script.js
