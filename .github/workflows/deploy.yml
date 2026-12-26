@@ -2,7 +2,10 @@
 name: NEXUS Deployment
 
 on:
-  push:
+  workflow_run:
+    workflows: ["NEXUS CI Pipeline"]
+    types:
+      - completed
     branches:
       - main
   workflow_dispatch:
@@ -18,11 +21,11 @@ concurrency:
 
 jobs:
   deploy:
+    if: ${{ github.event.workflow_run.conclusion == 'success' || github.event_name == 'workflow_dispatch' }}
+
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-
-    runs-on: ubuntu-latest
+      url: ${{ steps.deployment.outputs.page_url }}    runs-on: ubuntu-latest
 
     steps:
       - name: Get source code
